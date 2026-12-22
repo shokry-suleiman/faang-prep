@@ -8,10 +8,10 @@
 
 ## 📊 Overall Progress
 
-**Problems Solved: 121 / 151 — 80.1%**
+**Problems Solved: 135 / 151 — 89.4%**
 
 ```
-[████████████████████████████████████████░░░░░░░░░] 80.1%
+[█████████████████████████████████████████████░░░░░] 89.4%
 ```
 
 > Recounted directly from file content on this update — corrects any drift from manual tracking.
@@ -24,9 +24,9 @@
 |--------|--------|-------|----------|
 | 1 — Arrays | 8 | 9 | 89% █████████░ |
 | 2 — Strings | 6 | 8 | 75% ███████░░░ |
-| 3 — Linked Lists | 5 | 11 | 45% ████░░░░░░ |
+| 3 — Linked Lists | 11 | 11 | 100% ██████████ ✅ |
 | 4 — Stacks & Queues | 7 | 10 | 70% ███████░░░ |
-| 5 — Binary Trees & BST | 13 | 19 | 68% ██████░░░░ |
+| 5 — Binary Trees & BST | 19 | 19 | 100% ██████████ ✅ |
 | 6 — 2D Arrays | 7 | 9 | 78% ████████░░ |
 | 7 — Graphs | 11 | 17 | 65% ██████░░░░ |
 | 8 — Backtracking | 11 | 11 | 100% ██████████ ✅ |
@@ -35,7 +35,7 @@
 | 11 — Heaps | 11 | 11 | 100% ██████████ ✅ |
 | 12 — Sorting & Greedy | 10 | 12 | 83% ████████░░ |
 | 13 — Binary Search | 6 | 6 | 100% ██████████ ✅ |
-| 14 — Interface Design | 2 | 4 | 50% █████░░░░░ |
+| 14 — Interface Design | 4 | 4 | 100% ██████████ ✅ |
 
 ---
 
@@ -269,13 +269,13 @@ You're ready to move to Module 1 when:
 | --- | ---------------------------------- | ---------- | ---------------- | ------------------------------- |
 | 92  | Reverse Linked List II ✅           | Medium     | Pull-to-front    | M-N reversal (course Q#7)       |
 | 21  | Merge Two Sorted Lists ✅           | Easy       | Two Pointers     | Fundamental                     |
-| 143 | Reorder List                       | Medium     | Two Pointers     | Combines reverse + merge        |
-| 142 | Linked List Cycle II               | Medium     | Two Pointers     | Floyd's cycle — find start      |
-| 19  | Remove Nth Node From End           | Medium     | Two Pointers     | Two-pointer on LL               |
+| 143 | Reorder List ✅                     | Medium     | Two Pointers     | Combines reverse + merge        |
+| 142 | Linked List Cycle II ✅            | Medium     | Two Pointers     | Floyd's cycle — find start      |
+| 19  | Remove Nth Node From End ✅        | Medium     | Two Pointers     | Two-pointer on LL               |
 | 138 | Copy List with Random Pointer ✅    | Medium     | HashMap          | Deep copy with hashmap          |
-| 24  | Swap Nodes in Pairs                | Medium     | Pull-to-front    | Pull-to-front (k=2)            |
-| 25  | Reverse Nodes in k-Group           | Hard       | Pull-to-front    | Pull-to-front per group         |
-| 23  | Merge K Sorted Lists               | Hard       | Heap             | Heap + LL — stretch             |
+| 24  | Swap Nodes in Pairs ✅             | Medium     | Pull-to-front    | Pull-to-front (k=2)            |
+| 25  | Reverse Nodes in k-Group ✅        | Hard       | Pull-to-front    | Pull-to-front per group         |
+| 23  | Merge K Sorted Lists ✅            | Hard       | Heap             | Divide and conquer (interval doubling) or heap |
 
 ---
 
@@ -313,19 +313,19 @@ You're ready to move to Module 1 when:
 
 | #   | Problem                                 | Difficulty | Pattern          | Why                             |
 | --- | --------------------------------------- | ---------- | ---------------- | ------------------------------- |
-| 230 | Kth Smallest Element in BST             | Medium     | DFS              | BST in-order traversal          |
+| 230 | Kth Smallest Element in BST ✅ | Medium     | DFS              | BST in-order traversal          |
 | 98  | Validate Binary Search Tree ✅           | Medium     | DFS              | BST property check              |
-| 105 | Construct BT from Preorder and Inorder  | Medium     | DFS              | Tree construction               |
-| 236 | Lowest Common Ancestor of BT            | Medium     | DFS              | Classic recursion               |
-| 235 | LCA of a BST                            | Medium     | DFS              | BST shortcut                    |
+| 105 | Construct BT from Preorder and Inorder ✅ | Medium     | DFS              | Tree construction               |
+| 236 | Lowest Common Ancestor of BT ✅ | Medium     | DFS              | Classic recursion               |
+| 235 | LCA of a BST ✅ | Medium     | DFS              | BST shortcut                    |
 | 110  | Balanced Binary Tree ✅                 | Easy       | DFS              | Height-based balance check      |
 | 100  | Same Tree ✅                            | Easy       | DFS              | Structural equality recursion   |
 | 1791 | Find Center of Star Graph ✅            | Easy       | Graph            | Degree check — simple           |
 | 509  | Fibonacci Number ✅                     | Easy       | DP               | DP warm-up                      |
 | 557  | Reverse Words in a String III ✅        | Easy       | String           | String manipulation             |
 | 114 | Flatten Binary Tree to Linked List ✅   | Medium     | DFS              | Pre-order + pointer rewire      |
-| 124 | Binary Tree Maximum Path Sum            | Hard       | DFS              | Hard tree problem — stretch     |
-| 297 | Serialize and Deserialize Binary Tree   | Hard       | BFS/DFS          | Design + tree — stretch         |
+| 124 | Binary Tree Maximum Path Sum ✅ | Hard       | DFS              | Hard tree problem — stretch     |
+| 297 | Serialize and Deserialize Binary Tree ✅ | Hard       | BFS/DFS          | Design + tree — stretch         |
 
 ---
 
@@ -502,8 +502,8 @@ You're ready to move to Module 1 when:
 
 | #   | Problem                        | Difficulty | Pattern          | Key Concept                     |
 | --- | ------------------------------ | ---------- | ---------------- | ------------------------------- |
-| 146 | LRU Cache                     | Medium     | HashMap + LL     | Hashmap + doubly linked list         |
-| 380 | Insert Delete GetRandom O(1)  | Medium     | HashMap          | Hashmap + array                 |
+| 146 | LRU Cache ✅                  | Medium     | HashMap + LL     | Hashmap + doubly linked list    |
+| 380 | Insert Delete GetRandom O(1) ✅ | Medium     | HashMap          | Hashmap + array                 |
 | 355 | Design Twitter ✅              | Medium     | Heap             | Heap + OOP                      |
 | 981 | Time Based Key-Value Store ✅  | Medium     | Binary Search    | BS + design                     |
 
@@ -511,11 +511,11 @@ You're ready to move to Module 1 when:
 
 ## Progress Checklist
 
-- [ ] Module 1 — Arrays: 7/9 solved
+- [ ] Module 1 — Arrays: 8/9 solved
 - [ ] Module 2 — Strings: 6/8 solved
-- [ ] Module 3 — Linked Lists: 5/11 solved
+- [x] Module 3 — Linked Lists: 11/11 solved ✅ COMPLETE
 - [ ] Module 4 — Stacks & Queues: 7/10 solved
-- [ ] Module 5 — Binary Trees & BST: 13/19 solved
+- [x] Module 5 — Binary Trees & BST: 19/19 solved ✅ COMPLETE
 - [ ] Module 6 — 2D Arrays / Matrices: 7/9 solved
 - [ ] Module 7 — Graphs: 11/17 solved
 - [x] Module 8 — Recursion & Backtracking: 11/11 solved ✅ COMPLETE
@@ -524,5 +524,5 @@ You're ready to move to Module 1 when:
 - [x] Module 11 — Heaps & Priority Queues: 11/11 solved ✅ COMPLETE
 - [ ] Module 12 — Sorting & Greedy: 10/12 solved
 - [x] Module 13 — Binary Search: 6/6 solved ✅ COMPLETE
-- [ ] Module 14 — Interface Design: 2/4 solved
-- **Total: 121/151 solved — 80.1%**
+- [x] Module 14 — Interface Design: 4/4 solved ✅ COMPLETE
+- **Total: 135/151 solved — 89.4%**
